@@ -1,0 +1,153 @@
+/* Full background */
+.app {
+  background-color: #CACCCF;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Search bar */
+.search-container {
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  padding: 6px 10px;
+}
+/* .search-container {
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+  padding: 6px 10px;
+} */
+
+.search-icon {
+  font-size: 16px;
+  margin-right: 8px;
+  color: #666;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  padding: 6px 0;
+}
+
+.clear-btn {
+  border: none;
+  background: none;
+  color: #007bff;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.clear-btn:hover {
+  text-decoration: underline;
+}
+
+/* Contact list */
+.contact-list {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 12px;
+  padding-right: 6px;
+}
+
+.contact-card {
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.contact-name {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.contact-status {
+  font-size: 13px;
+  color: gray;
+}
+
+.no-contacts {
+  text-align: center;
+  color: gray;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.chat-box {
+  background-color: white;
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  max-height: 70px;              
+  transition: max-height 0.5s ease-in-out; /* smooth expand/shrink */
+  overflow: hidden;
+}
+
+.chat-box.expanded {
+  max-height: 600px;             
+}
+
+/* Fade-in effect for contact list */
+.contact-list {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 12px;
+  padding-right: 6px;
+  opacity: 0;                   /* start hidden */
+  transition: opacity 0.3s ease-in-out;
+}
+
+.chat-box.expanded .contact-list {
+  opacity: 1;                   /* fade in when expanded */
+}
+/* Menu bar */
+.menu-bar {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding: 8px 0;
+  margin-top: 10px;
+}
+.menu-count {
+  font-size: 12px;
+  background-color: #eee;
+  color: #333;
+  border-radius: 12px;
+  padding: 2px 6px;
+  margin-left: 6px;
+}
+
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  margin-right: 16px;
+  cursor: pointer;
+  color: #444;
+  transition: color 0.2s ease;
+}
+
+.menu-item:hover {
+  color: #007bff;
+}
+
+.menu-icon {
+  font-size: 16px;
+  margin-right: 6px;
+}
+
+.menu-spacer {
+  flex: 1; /* pushes settings to the right */
+}
